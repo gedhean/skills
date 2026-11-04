@@ -22,13 +22,14 @@ Use this skill when you need to:
 - Set up Helm chart repositories
 - Follow Helm best practices and conventions
 
-## Detailed patterns and worked examples
+## Routing
 
-Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
+- **Create or modify a chart:** Read `references/details.md` before changing files. Follow its workflow through validation, then run `scripts/validate-chart.sh <chart-directory>`.
+- **Review chart layout, `Chart.yaml`, values, templates, dependencies, or packaging:** Read the matching section of `references/chart-structure.md`.
+- **Need a worked pattern or command sequence:** Read the matching section of `references/details.md`.
+- **Need material from `references/docs/`:** Run `scripts/search-docs.sh "<query>" [docs-subdirectory]` before reading documentation. Use it for Helm behavior, best practices, commands, troubleshooting, APIs, or version-sensitive guidance; then read only matching files. Use section indexes for broader topics and never load the whole documentation tree.
 
-## Helm Documentation and Best Practices
-
-Helm documentation and best practices lives in `references/docs/` folder.
+For chart changes, stop only after the chart renders and lints successfully and the validation script completes without errors. Report warnings separately from failures.
 
 ## Best Practices
 
