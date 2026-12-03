@@ -24,6 +24,7 @@ Use this skill when you need to:
 
 ## Routing
 
+- **Chart Design Guide**: make sure to always check `references/design-guide.md` for helm chart design and guidelines.
 - **Create or modify a chart:** Read `references/details.md` before changing files. Follow its workflow through validation, then run `scripts/validate-chart.sh <chart-directory>`.
 - **Review chart layout, `Chart.yaml`, values, templates, dependencies, or packaging:** Read the matching section of `references/chart-structure.md`.
 - **Need a worked pattern or command sequence:** Read the matching section of `references/details.md`.

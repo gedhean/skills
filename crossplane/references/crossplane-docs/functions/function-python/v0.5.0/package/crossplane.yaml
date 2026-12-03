@@ -1,0 +1,9 @@
+---
+apiVersion: meta.pkg.crossplane.io/v1
+kind: Function
+metadata:
+  name: function-python
+spec:
+  capabilities:
+  - composition
+  - operation
